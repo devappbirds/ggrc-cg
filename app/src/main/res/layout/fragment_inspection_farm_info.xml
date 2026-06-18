@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvInspectionType"
+        style="@style/InspectionTextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Inspection Type: Sprinkler" />
+
+
+    <TextView
+        android:id="@+id/tvVillage"
+        style="@style/InspectionTextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvInspectionType"
+        tools:text="Village: Vadodara" />
+
+    <TextView
+        android:id="@+id/tvTaluka"
+        style="@style/InspectionTextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvVillage"
+        tools:text="Taluka: Vadodara" />
+
+    <TextView
+        android:id="@+id/tvDistrict"
+        style="@style/InspectionTextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTaluka"
+        tools:text="District: Vadodara" />
+
+    <TextView
+        android:id="@+id/labelFarmerPhone"
+        style="@style/InspectionTextView"
+        android:text="Farmer's Contact Number"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvDistrict" />
+
+    <EditText
+        android:id="@+id/edContact"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:background="@drawable/inspection_edittext_box"
+        android:hint="Phone Number"
+        android:inputType="phone"
+        android:maxLength="10"
+        android:paddingVertical="@dimen/_12sdp"
+        android:paddingStart="@dimen/_8sdp"
+        android:paddingEnd="0dp"
+        android:textColor="@color/color_212121"
+        android:textSize="@dimen/_12ssp"
+        app:layout_constraintTop_toBottomOf="@+id/labelFarmerPhone" />
+
+    <include
+        android:id="@+id/layoutBackNext"
+        layout="@layout/layout_back_next"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_8sdp"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

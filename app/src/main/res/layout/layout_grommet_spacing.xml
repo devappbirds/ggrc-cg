@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/InspectionTitleTextView"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:text="Grommet Spacing" />
+
+        <LinearLayout
+            android:id="@+id/llSpacing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvTitle">
+
+            <TextView
+                android:id="@+id/labelSpacing"
+                style="@style/InspectionTitleTextView"
+                android:text="Spacing (meters)"
+                android:textSize="@dimen/_10ssp"
+                android:layout_width="match_parent"
+                />
+
+            <com.grem.ggrc.utils.CustomEditText
+                android:id="@+id/edSpacing"
+                style="@style/InspectionItemEdittext"
+                android:layout_width="match_parent"
+                android:enabled="true"
+                android:layout_marginHorizontal="@dimen/_8sdp" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/llDistance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/llSpacing"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <TextView
+                android:id="@+id/labelDistance"
+                style="@style/InspectionTitleTextView"
+                android:text="Distance between two sprinklers on one lateral (meters)"
+                android:textSize="@dimen/_10ssp"
+                android:layout_width="match_parent"
+                />
+
+            <com.grem.ggrc.utils.CustomEditText
+                android:id="@+id/edDistance"
+                style="@style/InspectionItemEdittext"
+                android:layout_width="match_parent"
+                android:enabled="true"
+                android:layout_marginHorizontal="@dimen/_8sdp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llLateral"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/llDistance"
+            android:visibility="gone"
+            tools:visibility="visible"
+            >
+
+            <TextView
+                android:id="@+id/labelLateral"
+                style="@style/InspectionTitleTextView"
+                android:text="Lateral Spacing (meters)"
+                android:textSize="@dimen/_10ssp"
+                android:layout_width="match_parent"
+                />
+
+            <com.grem.ggrc.utils.CustomEditText
+                android:id="@+id/edLateral"
+                style="@style/InspectionItemEdittext"
+                android:layout_width="match_parent"
+                android:enabled="true"
+                android:layout_marginHorizontal="@dimen/_8sdp" />
+
+        </LinearLayout>
+
+
+
+<!--        <View
+            android:id="@+id/divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_marginHorizontal="@dimen/_16sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:background="@color/color_c3c3c3"
+            app:layout_constraintTop_toBottomOf="@id/llLateral" />-->
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

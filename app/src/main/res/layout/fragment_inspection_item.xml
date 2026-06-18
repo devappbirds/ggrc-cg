@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+  >
+
+
+    <TextView
+        android:id="@+id/tvTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Mat Group - Field"
+        style="@style/InspectionTitleTextView" />
+
+    <ImageView
+        android:id="@+id/ivSearch"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:src="@drawable/ic_search"
+        app:layout_constraintStart_toStartOf="@+id/tvTitle"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitle" />
+
+    <EditText
+        android:id="@+id/edSearch"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:background="@drawable/inspection_edittext_box"
+        android:hint="Search by Item No."
+        android:imeOptions="actionDone"
+        android:inputType="text"
+        android:maxLength="10"
+        android:paddingStart="@dimen/_8sdp"
+        android:paddingTop="@dimen/_5sdp"
+        android:paddingEnd="0dp"
+        android:paddingBottom="@dimen/_5sdp"
+        android:textColor="@color/color_212121"
+        android:textSize="@dimen/_12ssp"
+        app:layout_constraintBottom_toBottomOf="@+id/ivSearch"
+        app:layout_constraintEnd_toStartOf="@+id/labelClear"
+        app:layout_constraintStart_toEndOf="@+id/ivSearch"
+        app:layout_constraintTop_toTopOf="@+id/ivSearch" />
+
+
+    <TextView
+        android:id="@+id/labelClear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Clear"
+        android:layout_marginEnd="@dimen/_8sdp"
+        android:textColor="@color/color_212121"
+        app:layout_constraintBottom_toBottomOf="@+id/icCompleteAll"
+        app:layout_constraintEnd_toStartOf="@+id/divider"
+        app:layout_constraintTop_toTopOf="@+id/icCompleteAll" />
+
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="@dimen/_2sdp"
+        android:layout_height="0dp"
+        android:background="@color/color_c3c3c3"
+        android:layout_marginEnd="@dimen/_8sdp"
+        app:layout_constraintBottom_toBottomOf="@id/edSearch"
+        app:layout_constraintEnd_toStartOf="@+id/icCompleteAll"
+        app:layout_constraintTop_toTopOf="@id/edSearch" />
+
+    <com.grem.ggrc.utils.LineAwesome
+        android:id="@+id/icCompleteAll"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="@string/la_square_border"
+        android:textSize="@dimen/_28ssp"
+        android:layout_marginEnd="@dimen/_8sdp"
+        app:layout_constraintBottom_toBottomOf="@+id/ivSearch"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/ivSearch" />
+
+    <TextView
+        android:id="@+id/tvNoData"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No Item Found"
+        app:layout_constraintBottom_toBottomOf="@+id/rvItem"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/edSearch"
+        android:visibility="gone"
+        />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvItem"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        tools:listitem="@layout/inspection_item_list_layout"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintBottom_toTopOf="@+id/layoutBackNext"
+        app:layout_constraintTop_toBottomOf="@+id/edSearch" />
+
+
+    <include
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:id="@+id/layoutBackNext"
+        layout="@layout/layout_back_next"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="@dimen/_8sdp"/>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

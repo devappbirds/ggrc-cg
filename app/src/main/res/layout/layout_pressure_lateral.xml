@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/InspectionTitleTextView"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:text="Pressure on Lateral" />
+
+        <LinearLayout
+            android:id="@+id/llInletPressure"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvTitle"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <TextView
+                android:id="@+id/labelInletPressure"
+                style="@style/InspectionTitleTextView"
+                android:text="Inlet pressure near Grommet take-off (kg/cm2)"
+                android:textSize="@dimen/_10ssp"
+                />
+
+            <com.grem.ggrc.utils.CustomEditText
+                android:id="@+id/edInletPressure"
+                style="@style/InspectionItemEdittext"
+                android:layout_width="match_parent"
+                android:enabled="true"
+                android:layout_marginHorizontal="@dimen/_8sdp"
+                />
+
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:id="@+id/llGrommetTakeOff"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/llInletPressure"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <TextView
+                android:id="@+id/labelGrommetTakeOff"
+                style="@style/InspectionTitleTextView"
+                android:text="Near Grommet take-off (kg/cm2)"
+                android:textSize="@dimen/_10ssp"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="@dimen/_8sdp">
+
+                <com.grem.ggrc.utils.CustomEditText
+                    android:id="@+id/edGrommetTakeOff1"
+                    style="@style/InspectionItemEdittext"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:enabled="true"
+                    android:hint="1"
+                    android:gravity="center"
+                    />
+
+                <com.grem.ggrc.utils.CustomEditText
+                    android:id="@+id/edGrommetTakeOff2"
+                    style="@style/InspectionItemEdittext"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:enabled="true"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:hint="2"
+                    android:gravity="center"
+                    />
+
+                <com.grem.ggrc.utils.CustomEditText
+                    android:id="@+id/edGrommetTakeOff3"
+                    style="@style/InspectionItemEdittext"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:enabled="true"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:hint="3"
+                    android:gravity="center"
+                    />
+
+                <com.grem.ggrc.utils.CustomEditText
+                    android:id="@+id/edGrommetTakeOff4"
+                    style="@style/InspectionItemEdittext"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:enabled="true"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:hint="4"
+                    android:gravity="center"
+                    />
+
+                <com.grem.ggrc.utils.CustomEditText
+                    android:id="@+id/edGrommetTakeOff5"
+                    style="@style/InspectionItemEdittext"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:enabled="true"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:hint="5"
+                    android:gravity="center"
+                    />
+
+
+            </LinearLayout>
+
+
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llAtEnd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/llGrommetTakeOff"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <TextView
+                android:id="@+id/labelAtEnd"
+                style="@style/InspectionTitleTextView"
+                android:text="At the end of lateral (kg/cm2)"
+                android:textSize="@dimen/_10ssp"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="@dimen/_8sdp">
+
+                <com.grem.ggrc.utils.CustomEditText
+                    android:id="@+id/edAtEnd1"
+                    style="@style/InspectionItemEdittext"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:enabled="true"
+                    android:hint="1"
+                    android:gravity="center"
+                    />
+
+                <com.grem.ggrc.utils.CustomEditText
+                    android:id="@+id/edAtEnd2"
+                    style="@style/InspectionItemEdittext"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:enabled="true"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:hint="2"
+                    android:gravity="center"
+                    />
+
+                <com.grem.ggrc.utils.CustomEditText
+                    android:id="@+id/edAtEnd3"
+                    style="@style/InspectionItemEdittext"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:enabled="true"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:hint="3"
+                    android:gravity="center"
+                    />
+
+                <com.grem.ggrc.utils.CustomEditText
+                    android:id="@+id/edAtEnd4"
+                    style="@style/InspectionItemEdittext"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:enabled="true"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:hint="4"
+                    android:gravity="center"
+                    />
+
+                <com.grem.ggrc.utils.CustomEditText
+                    android:id="@+id/edAtEnd5"
+                    style="@style/InspectionItemEdittext"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:enabled="true"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:hint="5"
+                    android:gravity="center"
+                    />
+
+
+            </LinearLayout>
+
+
+
+
+        </LinearLayout>
+
+<!--        <View
+            android:id="@+id/divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_marginHorizontal="@dimen/_16sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:background="@color/color_c3c3c3"
+            app:layout_constraintTop_toBottomOf="@id/llAtEnd" />-->
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

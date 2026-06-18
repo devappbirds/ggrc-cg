@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Grem" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/color_70bc2c</item>
+        <item name="colorPrimaryVariant">@color/color_83c44c</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/color_689F38</item>
+        <item name="colorSecondaryVariant">@color/color_2d510e</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" >?attr/colorSecondary</item>
+        <!-- Customize your theme here. -->
+
+        <item name="android:windowBackground">@color/color_e6e6e6</item>
+    </style>
+</resources>

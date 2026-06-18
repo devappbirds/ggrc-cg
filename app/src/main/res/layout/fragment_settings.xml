@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.grem.ggrc.component.GremToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clStorage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:background="@drawable/gradient_rounded_rectangle_bg"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <TextView
+            android:id="@+id/labelStorageUtilized"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:fontFamily="@font/montserrat"
+            android:maxLines="1"
+            android:paddingVertical="@dimen/_12sdp"
+            android:text="Storage Utilized"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_15ssp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/tvUsedStorage"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvUsedStorage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_18ssp"
+            app:layout_constraintBottom_toBottomOf="@+id/labelStorageUtilized"
+            app:layout_constraintEnd_toStartOf="@+id/tvAvailableStorage"
+            app:layout_constraintTop_toTopOf="@+id/labelStorageUtilized"
+            tools:text="50 GB" />
+
+        <TextView
+            android:id="@+id/tvAvailableStorage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_12sdp"
+            android:textColor="@color/color_e6e6e6"
+            app:layout_constraintBottom_toBottomOf="@+id/tvUsedStorage"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvUsedStorage"
+            app:layout_constraintVertical_bias="0.6"
+            tools:text="  | 100 GB" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/labelDuration"
+        style="@style/SettingLabelTextView"
+        android:maxLines="2"
+        android:text="Photos of submitted inspections will auto-delete in"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/clStorage" />
+
+
+    <FrameLayout
+        android:id="@+id/cvDuration"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_8ssp"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:background="@drawable/gradient_rounded_border"
+        app:layout_constraintEnd_toStartOf="@+id/labelDays"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/labelDuration">
+
+        <Spinner
+            android:id="@+id/spDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvSaveCleanUp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:background="@drawable/gradient_rounded_rectangle_bg"
+        android:paddingHorizontal="@dimen/_12sdp"
+        android:paddingVertical="@dimen/_5sdp"
+        android:text="Save"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_13ssp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cvDuration" />
+
+    <TextView
+        android:id="@+id/labelDays"
+        style="@style/SettingLabelTextView"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="0dp"
+        android:gravity="end"
+        android:textSize="@dimen/_13ssp"
+        app:layout_constraintBottom_toBottomOf="@+id/cvDuration"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/cvDuration"
+        tools:text="1 Day" />
+
+
+    <Switch
+        android:id="@+id/switchCamera"
+        style="@style/SettingLabelTextView"
+        android:layout_marginTop="@dimen/_5sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvSaveCleanUp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Use Device Camera"
+        tools:ignore="MissingConstraints,UseSwitchCompatOrMaterialXml" />
+
+    <View
+        android:id="@+id/dividerView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/switchCamera"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:layout_marginHorizontal="@dimen/_7sdp"
+        android:background="@android:color/darker_gray"/>
+
+    <TextView
+        android:id="@+id/labelToast"
+        style="@style/SettingLabelTextView"
+        android:maxLines="2"
+        android:text="Location Auto Refresh Interval"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/dividerView" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/labelToast">
+
+        <RadioButton
+            android:id="@+id/radio30Sec"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/color_212121"
+            android:text="30 sec"
+            android:layout_marginTop="5dp"
+            android:textSize="@dimen/_13sdp" />
+
+        <RadioButton
+            android:id="@+id/radio1Min"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/color_212121"
+            android:text="1 min"
+            android:layout_marginTop="0dp"
+            android:checked="false"
+            android:textSize="@dimen/_13sdp" />
+
+        <RadioButton
+            android:id="@+id/radio2Min"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/color_212121"
+            android:text="2 min"
+            android:layout_marginTop="0dp"
+            android:checked="false"
+            android:textSize="@dimen/_13sdp" />
+
+        <RadioButton
+            android:id="@+id/radio5Min"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/color_212121"
+            android:text="5 min"
+            android:layout_marginTop="0dp"
+            android:checked="false"
+            android:textSize="@dimen/_13sdp" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/tvCleanUpLog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:layout_marginBottom="@dimen/_8sdp"
+        android:gravity="center"
+        app:layout_constraintBottom_toTopOf="@id/cvManualDelete"
+        tools:layout_editor_absoluteX="21dp"
+        tools:text="Last Clean Up: 29/02-2022 1:00 AM" />
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvManualDelete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_32sdp"
+        android:layout_marginBottom="@dimen/_8sdp"
+        app:cardBackgroundColor="@color/color_ff0000"
+        app:cardCornerRadius="8dp"
+        app:layout_constraintBottom_toTopOf="@id/cvExportDatabase"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal"
+            android:paddingVertical="@dimen/_5sdp">
+
+            <com.grem.ggrc.utils.LineAwesome
+                android:id="@+id/icDelete"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/la_trash"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_18ssp" />
+
+
+            <TextView
+                android:id="@+id/labelManualDelete"
+                style="@style/SettingLabelTextView"
+                android:layout_width="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginStart="0dp"
+                android:layout_marginTop="0dp"
+                android:layout_marginEnd="0dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="Delete submitted inspection(s) photo(s)."
+                android:textColor="@color/white" />
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvExportDatabase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_32sdp"
+        android:layout_marginBottom="@dimen/_8sdp"
+        app:cardBackgroundColor="@color/color_ff0000"
+        app:cardCornerRadius="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal"
+            android:paddingVertical="@dimen/_5sdp">
+
+            <com.grem.ggrc.utils.LineAwesome
+                android:id="@+id/icDatabase"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_18ssp" />
+
+            <TextView
+                android:id="@+id/labelExportDatabase"
+                style="@style/SettingLabelTextView"
+                android:layout_width="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginStart="0dp"
+                android:layout_marginTop="0dp"
+                android:layout_marginEnd="0dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="Export Database"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

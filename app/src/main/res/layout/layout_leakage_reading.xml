@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/InspectionTitleTextView"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:text="Leakage Readings" />
+
+        <CheckBox
+            android:id="@+id/cbAll0"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/montserrat"
+            android:text="All Readings zero"
+            android:textSize="@dimen/_10ssp"
+            app:layout_constraintStart_toStartOf="@+id/tvTitle"
+            app:layout_constraintTop_toBottomOf="@+id/tvTitle" />
+
+        <TextView
+            android:id="@+id/labelHead"
+            style="@style/InspectionTitleTextView"
+            android:text="Head Unit"
+            android:textSize="@dimen/_10ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/cbAll0" />
+
+        <com.grem.ggrc.utils.CustomEditText
+            android:id="@+id/edHead"
+            style="@style/InspectionItemEdittext"
+            android:layout_width="0dp"
+            android:enabled="true"
+            app:layout_constraintEnd_toEndOf="@+id/tvTitle"
+            app:layout_constraintStart_toStartOf="@+id/tvTitle"
+            app:layout_constraintTop_toBottomOf="@+id/labelHead" />
+
+        <TextView
+            android:id="@+id/labelMain"
+            style="@style/InspectionTitleTextView"
+            android:text="Main Unit"
+            android:textSize="@dimen/_10ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/edHead" />
+
+        <com.grem.ggrc.utils.CustomEditText
+            android:id="@+id/edMain"
+            style="@style/InspectionItemEdittext"
+            android:layout_width="0dp"
+            android:enabled="true"
+            app:layout_constraintEnd_toEndOf="@+id/tvTitle"
+            app:layout_constraintStart_toStartOf="@+id/tvTitle"
+            app:layout_constraintTop_toBottomOf="@+id/labelMain" />
+
+        <TextView
+            android:id="@+id/labelSubMain"
+            style="@style/InspectionTitleTextView"
+            android:text="Sub Main Unit"
+            android:textSize="@dimen/_10ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/edMain" />
+
+        <com.grem.ggrc.utils.CustomEditText
+            android:id="@+id/edSubMain"
+            style="@style/InspectionItemEdittext"
+            android:layout_width="0dp"
+            android:enabled="true"
+            app:layout_constraintEnd_toEndOf="@+id/tvTitle"
+            app:layout_constraintStart_toStartOf="@+id/tvTitle"
+            app:layout_constraintTop_toBottomOf="@+id/labelSubMain" />
+
+        <TextView
+            android:id="@+id/labelLateral"
+            style="@style/InspectionTitleTextView"
+            android:text="Lateral"
+            android:textSize="@dimen/_10ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/edSubMain" />
+
+        <com.grem.ggrc.utils.CustomEditText
+            android:id="@+id/edLateral"
+            style="@style/InspectionItemEdittext"
+            android:layout_width="0dp"
+            android:enabled="true"
+            app:layout_constraintEnd_toEndOf="@+id/tvTitle"
+            app:layout_constraintStart_toStartOf="@+id/tvTitle"
+            app:layout_constraintTop_toBottomOf="@+id/labelLateral" />
+
+
+<!--        <View
+            android:id="@+id/divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_marginHorizontal="@dimen/_16sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:background="@color/color_c3c3c3"
+            app:layout_constraintTop_toBottomOf="@id/edLateral" />-->
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

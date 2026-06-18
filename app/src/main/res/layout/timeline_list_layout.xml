@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <FrameLayout
+        android:id="@+id/fl"
+        android:layout_width="@dimen/_30sdp"
+        android:layout_height="@dimen/_30sdp"
+        android:background="@drawable/circle_background"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:backgroundTint="?colorSecondary">
+
+        <com.grem.ggrc.utils.LineAwesome
+            android:id="@+id/icStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            tools:text="@string/la_circle_tick"
+            android:textSize="@dimen/_15ssp"
+            android:maxLines="1"
+            tools:textColor="@color/white" />
+
+    </FrameLayout>
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="@dimen/_20sdp"
+        android:layout_height="@dimen/_2sdp"
+        app:layout_constraintBottom_toBottomOf="@+id/fl"
+        app:layout_constraintStart_toEndOf="@+id/fl"
+        app:layout_constraintTop_toTopOf="@+id/fl"
+        tools:background="?colorSecondary" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

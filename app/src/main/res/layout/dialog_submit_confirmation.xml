@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="@dimen/_10sdp"
+        android:layout_marginHorizontal="@dimen/_10sdp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:paddingVertical="@dimen/_12sdp">
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/montserrat"
+                android:gravity="center"
+                android:text="Submit Inspection"
+                android:textColor="@color/color_212121"
+                android:textSize="@dimen/_16ssp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_8sdp"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/raleway"
+                android:gravity="center"
+                android:text="Are you sure you want to submit this inspection?"
+                android:textColor="@color/color_212121"
+                android:textSize="@dimen/_13ssp"
+                app:layout_constraintTop_toBottomOf="@+id/tvTitle" />
+
+            <TextView
+                android:id="@+id/labelExceptionHead"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_8sdp"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/montserrat"
+                android:text="Exception(s) for Head"
+                android:textColor="@color/color_212121"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@+id/tvMessage" />
+
+            <TextView
+                android:id="@+id/tvExceptionHead"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_8sdp"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/color_212121"
+                android:textSize="@dimen/_10ssp"
+                app:layout_constraintTop_toBottomOf="@+id/labelExceptionHead"
+                tools:text="Emitting Pipe (PC) - 16 mm 1to4LPH, 100 cm (Diff:6999)" />
+
+            <TextView
+                android:id="@+id/labelExceptionField"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_8sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:fontFamily="@font/montserrat"
+                android:text="Exception(s) for Field"
+                android:textColor="@color/color_212121"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@+id/tvExceptionHead" />
+
+            <TextView
+                android:id="@+id/tvExceptionField"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_8sdp"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/color_212121"
+                android:textSize="@dimen/_10ssp"
+                app:layout_constraintTop_toBottomOf="@+id/labelExceptionField"
+                tools:text="Emitting Pipe (PC) - 16 mm 1to4LPH, 100 cm (Diff:6999)" />
+
+            <TextView
+                android:id="@+id/tvCancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:background="@drawable/gradient_rounded_rectangle_bg"
+                android:fontFamily="@font/montserrat"
+                android:padding="@dimen/_8sdp"
+                android:text="Cancel"
+                android:textColor="@color/white"
+                app:layout_constraintEnd_toStartOf="@+id/tvSubmitLater"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvExceptionField" />
+
+
+            <TextView
+                android:id="@+id/tvSubmitLater"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/gradient_rounded_rectangle_bg"
+                android:fontFamily="@font/montserrat"
+                android:padding="@dimen/_8sdp"
+                android:text="Submit Later"
+                android:textColor="@color/white"
+                app:layout_constraintEnd_toStartOf="@+id/tvSubmit"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toEndOf="@+id/tvCancel"
+                app:layout_constraintTop_toTopOf="@+id/tvCancel" />
+
+            <TextView
+                android:id="@+id/tvSubmit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/gradient_rounded_rectangle_bg"
+                android:fontFamily="@font/montserrat"
+                android:padding="@dimen/_8sdp"
+                android:text="Submit"
+                android:textColor="@color/white"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toEndOf="@+id/tvSubmitLater"
+                app:layout_constraintTop_toTopOf="@+id/tvSubmitLater" />
+
+            <androidx.constraintlayout.widget.Group
+                android:id="@+id/groupExceptionHead"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:constraint_referenced_ids="labelExceptionHead, tvExceptionHead"
+                android:visibility="gone"
+                tools:visibility="visible"
+               />
+
+
+            <androidx.constraintlayout.widget.Group
+                android:id="@+id/groupExceptionField"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:constraint_referenced_ids="labelExceptionField, tvExceptionField"
+                android:visibility="gone"
+                tools:visibility="visible"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+</LinearLayout>
+

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="la_caret_left">&#xf104;</string>
+    <string name="la_caret_right">&#xf105;</string>
+    <string name="la_caret_left_alt">&#xf0d9;</string>
+    <string name="la_caret_right_alt">&#xf0da;</string>
+    <string name="la_caret_down">&#xf107;</string>
+    <string name="la_square_caret_down">&#xf150;</string>
+    <string name="la_leaf">&#xf06c;</string>
+    <string name="la_hamburger">&#xf0c9;</string>
+    <string name="la_circle_tick">&#xf058;</string>
+    <string name="la_square_border">&#xf04d;</string>
+    <string name="la_square_tick">&#xf14a;</string>
+    <string name="la_exclamation_circle">&#xf06a;</string>
+    <string name="la_trash">&#xf1f8;</string>
+    <string name="la_pen">&#xf304;</string>
+    <string name="la_cloud_alt">&#xf381;</string>
+
+</resources>

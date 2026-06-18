@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "APK",
+    "kind": "Directory"
+  },
+  "applicationId": "com.ggrc.grem.beta",
+  "variantName": "gremLiveBetaRelease",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 2,
+      "versionName": "3.0.10-beta",
+      "outputFile": "app-grem-liveBeta-release.apk"
+    }
+  ],
+  "elementType": "File"
+}

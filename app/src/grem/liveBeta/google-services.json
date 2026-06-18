@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "851489951402",
+    "project_id": "grem-5506c",
+    "storage_bucket": "grem-5506c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:851489951402:android:a6acb7b0e11b13b7b64ad3",
+        "android_client_info": {
+          "package_name": "com.ggrc.grem"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "851489951402-91v0smo6lbu4i327ddee9hts60i4vgl5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQbP-qbkN6OB6wZSOjpyzuWq-6f7JSLBU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "851489951402-91v0smo6lbu4i327ddee9hts60i4vgl5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:851489951402:android:92a66a80d534de52b64ad3",
+        "android_client_info": {
+          "package_name": "com.ggrc.grem.beta"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "851489951402-91v0smo6lbu4i327ddee9hts60i4vgl5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQbP-qbkN6OB6wZSOjpyzuWq-6f7JSLBU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "851489951402-91v0smo6lbu4i327ddee9hts60i4vgl5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

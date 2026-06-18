@@ -1,0 +1,208 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'kotlin-android'
+    id 'kotlin-kapt'
+    id 'dagger.hilt.android.plugin'
+    id 'com.google.firebase.crashlytics'
+    id 'com.google.gms.google-services'
+    id("kotlin-parcelize")
+}
+
+android {
+    namespace "com.grem.ggrc"
+    compileSdk 35
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+    }
+
+    defaultConfig {
+        minSdk 24
+        targetSdk 35
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        kapt {
+            arguments {
+                arg("room.schemaLocation", "$projectDir/schemas")
+            }
+        }
+        signingConfig signingConfigs.debug
+        //Don't use this for uploading the apk to the play store, use app dedicated keystore.
+    }
+
+    flavorDimensions 'app', 'server'
+    productFlavors {
+
+        grem {
+            def appName = "GREM 6.0"
+            applicationId "com.grem.ggrc"
+            versionCode 6
+            versionName "6.2"
+            dimension 'app'
+            resValue "string", "appName", "${appName}"
+            manifestPlaceholders = [appName: "${appName}"]
+        }
+
+        live {
+            dimension 'server'
+//            buildConfigField("String", "BASE_URL", '"http://208.109.10.214:1005/"') // staging
+            buildConfigField("String", "BASE_URL", '"http://210.212.184.131:9965/"') // live
+            manifestPlaceholders = [appNameSuffix: "", appIcon: "@mipmap/ic_ggrc", appIconRound: "@mipmap/ic_ggrc_round"]
+        }
+
+       /* liveBeta {
+            dimension 'server'
+            versionNameSuffix "-beta"
+            applicationIdSuffix ".beta"
+            buildConfigField("String", "BASE_URL", '"http://208.109.10.214:1005/"') // staging
+//            buildConfigField("String", "BASE_URL", '"http://210.212.184.131:9965/"') // live
+            manifestPlaceholders = [appNameSuffix: " BETA", appIcon: "@mipmap/ic_ggrc_beta", appIconRound: "@mipmap/ic_ggrc_round_beta"]
+        }*/
+
+/*        staging{
+            dimension 'server'
+            applicationIdSuffix ".staging"
+            versionNameSuffix "-staging"
+            manifestPlaceholders = [appNameSuffix:" Staging"]
+            buildConfigField("String", "BASE_URL", '"http://210.212.184.131:9965/"') //TODO update it
+        }*/
+
+
+    }
+
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+}
+
+dependencies {
+
+    implementation 'androidx.core:core-ktx:1.7.0'
+    implementation 'androidx.appcompat:appcompat:1.5.1'
+    implementation 'com.google.android.material:material:1.7.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'com.google.android.gms:play-services-location:21.0.1'
+    implementation 'androidx.work:work-runtime-ktx:2.7.1'
+    implementation 'com.google.android.gms:play-services-maps:19.1.0'
+    implementation 'com.google.maps.android:android-maps-utils:2.3.0'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.4'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.0'
+
+
+    implementation 'joda-time:joda-time:2.9.9'
+    testImplementation 'junit:junit:4.13.2'
+
+    def lifecycle_version = "2.5.1"
+    def nav_version = "2.5.3"
+    def intuit_version = "1.0.6"
+    def hilt_version = "2.50"
+    def paging_version = "3.1.1"
+    def retrofit = '2.7.1'
+    def room_version = "2.6.1"
+    def cameraX = "1.4.2"
+
+    // ViewModel
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycle_version"
+    // ViewModel utilities for Compose
+    implementation "androidx.lifecycle:lifecycle-viewmodel-compose:$lifecycle_version"
+    // LiveData
+    implementation "androidx.lifecycle:lifecycle-livedata-ktx:$lifecycle_version"
+    // Lifecycles only (without ViewModel or LiveData)
+    implementation "androidx.lifecycle:lifecycle-runtime-ktx:$lifecycle_version"
+
+    // Saved state module for ViewModel
+    implementation "androidx.lifecycle:lifecycle-viewmodel-savedstate:$lifecycle_version"
+
+    // Navigation Component
+    implementation "androidx.navigation:navigation-fragment-ktx:$nav_version"
+    implementation "androidx.navigation:navigation-ui-ktx:$nav_version"
+
+    // Annotation processor
+    kapt "androidx.lifecycle:lifecycle-compiler:$lifecycle_version"
+
+    // Hilt (Dagger2)
+    implementation "com.google.dagger:hilt-android:$hilt_version"
+    implementation "androidx.hilt:hilt-work:1.0.0"
+    implementation 'androidx.hilt:hilt-common:1.0.0'
+    kapt "androidx.hilt:hilt-compiler:1.0.0"
+    kapt "com.google.dagger:hilt-compiler:$hilt_version"
+
+    // Coroutines
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-core:1.6.4'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4'
+
+    // Coroutine Lifecycle Scopes
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1"
+    implementation "androidx.lifecycle:lifecycle-runtime-ktx:2.5.1"
+
+    // Retrofit
+    implementation "com.squareup.retrofit2:retrofit:$retrofit"
+    implementation "com.squareup.retrofit2:converter-gson:$retrofit"
+    implementation "com.squareup.retrofit2:converter-scalars:$retrofit"
+    implementation "com.squareup.okhttp3:logging-interceptor:4.9.2"
+
+    //intuit sdp/ssp
+    implementation "com.intuit.sdp:sdp-android:$intuit_version"
+    implementation "com.intuit.ssp:ssp-android:$intuit_version"
+
+    //Circle Image View
+    implementation 'de.hdodenhof:circleimageview:3.1.0'
+
+    //Data store
+    implementation "androidx.datastore:datastore-preferences:1.0.0"
+
+    //Room DB
+    implementation "androidx.room:room-ktx:$room_version"
+    kapt "androidx.room:room-compiler:$room_version"
+
+    //Glide
+    implementation 'com.github.bumptech.glide:glide:4.13.0'
+    kapt 'com.github.bumptech.glide:compiler:4.13.0'
+
+    //Shimmer layout
+    implementation 'com.facebook.shimmer:shimmer:0.5.0'
+
+    //Paging Library
+    implementation "androidx.paging:paging-runtime-ktx:$paging_version"
+
+    //Custom SnackBar
+    implementation 'com.github.matecode:Snacky:1.1.5'
+
+    //Image Compressor
+    implementation 'id.zelory:compressor:3.0.1'
+
+    //Zoomable Imageview
+    implementation 'com.github.chrisbanes:PhotoView:2.0.0'
+
+    // Barcode model dependencies
+    implementation 'com.google.mlkit:barcode-scanning:17.0.2'
+
+    // CameraX dependencies
+    implementation "androidx.camera:camera-camera2:$cameraX"
+    implementation "androidx.camera:camera-lifecycle:$cameraX"
+    implementation "androidx.camera:camera-view:$cameraX"
+
+    // Import the BoM for the Firebase platform
+    implementation platform('com.google.firebase:firebase-bom:30.3.2')
+    // Declare the dependencies for the Crashlytics and Analytics libraries
+    // When using the BoM, you don't specify versions in Firebase library dependencies
+    implementation 'com.google.firebase:firebase-crashlytics-ktx'
+
+    //Camera View
+//    api 'com.otaliastudios:cameraview:2.7.2'
+
+
+}

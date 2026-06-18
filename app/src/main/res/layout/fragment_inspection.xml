@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.grem.ggrc.component.GremToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <FrameLayout
+        android:id="@+id/flGpsStatus"
+        android:layout_width="@dimen/_25sdp"
+        android:layout_height="@dimen/_25sdp"
+        android:background="@drawable/circle_background"
+        app:layout_constraintBottom_toBottomOf="@+id/toolbar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/toolbar"
+        android:layout_marginEnd="@dimen/_32sdp">
+
+        <TextView
+            android:id="@+id/tvGpsStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textSize="@dimen/_9ssp"
+            android:text="GPS"
+            tools:textColor="@color/color_212121" />
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvRegNo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar"
+        tools:text="Reg No: 2022-GREM-D-00001"
+        style="@style/InspectionTextView" />
+
+    <TextView
+        android:id="@+id/tvGpsDate"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvRegNo"
+        tools:text="GPS Date: 27-Nov-2022 13:00:00"
+        style="@style/InspectionTextView" />
+
+    <TextView
+        android:id="@+id/tvFarmerName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvGpsDate"
+        tools:text="Farmer Name: Akrit Khanna"
+        style="@style/InspectionTextView" />
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/vpInspection"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvFarmerName" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="@dimen/_100sdp"
+        android:layout_height="@dimen/_100sdp"
+        android:src="@drawable/ic_ggrc"
+        app:layout_constraintBottom_toTopOf="@+id/labelDeviceId"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.15"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/labelDeviceId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/raleway"
+        android:text="Device Id"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:textColor="@color/color_212121"
+        android:textSize="@dimen/_14ssp"
+        app:layout_constraintBottom_toTopOf="@+id/tvDeviceId"
+        app:layout_constraintStart_toStartOf="@+id/tvDeviceId"
+        app:layout_constraintTop_toBottomOf="@+id/ivLogo" />
+
+    <TextView
+        android:id="@+id/tvDeviceId"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:background="@drawable/login_details_box"
+        android:fontFamily="@font/montserrat"
+        android:paddingVertical="@dimen/_12ssp"
+        android:paddingStart="@dimen/_8sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:paddingEnd="0dp"
+        android:textColor="@color/color_212121"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textSize="@dimen/_12ssp"
+        app:layout_constraintBottom_toTopOf="@+id/labelIMEI"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/labelDeviceId"
+        tools:text="e6969696948" />
+
+
+    <TextView
+        android:id="@+id/labelIMEI"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/raleway"
+        android:text="IMEI"
+        android:textSize="@dimen/_14ssp"
+        android:textColor="@color/color_212121"
+        android:layout_marginTop="@dimen/_8sdp"
+        app:layout_constraintBottom_toTopOf="@+id/tvIMEI"
+        app:layout_constraintStart_toStartOf="@+id/tvIMEI"
+        app:layout_constraintTop_toBottomOf="@+id/tvDeviceId" />
+
+    <TextView
+        android:id="@+id/tvIMEI"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:background="@drawable/login_details_box"
+        android:fontFamily="@font/montserrat"
+        android:paddingVertical="@dimen/_12ssp"
+        android:paddingStart="@dimen/_8sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:textSize="@dimen/_12ssp"
+        android:paddingEnd="0dp"
+        android:textColor="@color/color_212121"
+        app:layout_constraintBottom_toTopOf="@+id/tvLogin"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        android:ellipsize="end"
+        android:maxLines="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/labelIMEI"
+        tools:text="983029953877923" />
+
+
+    <TextView
+        android:id="@+id/tvLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/gradient_rounded_rectangle_bg"
+        android:fontFamily="@font/montserrat"
+        android:paddingHorizontal="@dimen/_24sdp"
+        android:paddingVertical="@dimen/_10sdp"
+        android:text="Login"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_14ssp"
+        android:layout_marginTop="@dimen/_8sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvIMEI" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<resources>
+    <!--<string name="app_name">GREM</string>-->
+    <string name="str_error_permission_denied"><![CDATA[Please grant Camera, Storage and Location permissions.]]></string>
+    <string name="str_no_qr_data">Something went wrong, No Farm Data.</string>
+    <string name="str_invalid_qr">Can\'t read the QR Code. Try again.</string>
+    <string name="str_permission_granted_greetings">Thank you for granting the permission(s).</string>
+    <string name="str_no_internet">Please connect to the internet.</string>
+    <string name="str_error_location_permission">Please grant the location permission.</string>
+    <string name="str_photo_missing">One or more photo(s) are missing.</string>
+    <string name="map_api_key">AIzaSyDPgHlb-Jr6wg81Nm5iE58jjAEIwQXYDEA</string>
+    <string name="validation_not_possible_as_internet_is_not_available_click_skip_to_continue">Validation not possible as internet is not available, Click Skip to continue.</string>
+</resources>

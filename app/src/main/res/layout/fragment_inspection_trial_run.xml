@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:text="Trial Run Results"
+        style="@style/InspectionTitleTextView" />
+
+    <HorizontalScrollView
+        android:id="@+id/svTimeline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitle"
+       >
+
+        <LinearLayout
+            android:id="@+id/llTimeline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            >
+
+            <FrameLayout
+                android:id="@+id/fl1"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:background="@drawable/circle_background"
+                tools:backgroundTint="?colorSecondary">
+
+                <TextView
+                    android:id="@+id/icStatus1"
+                    android:text="1"
+                    tools:textColor="@color/white"
+                    style="@style/TimelineTextView" />
+
+            </FrameLayout>
+
+            <View
+                android:id="@+id/divider1"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_2sdp"
+                android:layout_gravity="center"
+                android:background="@color/white" />
+
+            <FrameLayout
+                android:id="@+id/fl2"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:background="@drawable/circle_background"
+                tools:backgroundTint="?colorSecondary">
+
+                <TextView
+                    android:id="@+id/icStatus2"
+                    android:text="2"
+                    tools:textColor="@color/white"
+                    style="@style/TimelineTextView" />
+
+            </FrameLayout>
+
+            <View
+                android:id="@+id/divider2"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_2sdp"
+                android:layout_gravity="center"
+                android:background="@color/white" />
+
+            <FrameLayout
+                android:id="@+id/fl3"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:background="@drawable/circle_background"
+                tools:backgroundTint="?colorSecondary">
+
+                <TextView
+                    android:id="@+id/icStatus3"
+                    android:text="3"
+                    tools:textColor="@color/white"
+                    style="@style/TimelineTextView" />
+
+            </FrameLayout>
+
+            <View
+                android:id="@+id/divider3"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_2sdp"
+                android:layout_gravity="center"
+                android:background="@color/white" />
+
+            <FrameLayout
+                android:id="@+id/fl4"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:background="@drawable/circle_background"
+                tools:backgroundTint="?colorSecondary">
+
+                <TextView
+                    android:id="@+id/icStatus4"
+                    android:text="4"
+                    tools:textColor="@color/white"
+                    style="@style/TimelineTextView" />
+            </FrameLayout>
+            <View
+                android:id="@+id/divider4"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_2sdp"
+                android:layout_gravity="center"
+                android:background="@color/white" />
+
+            <FrameLayout
+                android:id="@+id/fl5"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:background="@drawable/circle_background"
+                tools:backgroundTint="?colorSecondary">
+
+                <TextView
+                    android:id="@+id/icStatus5"
+                    android:text="5"
+                    tools:textColor="@color/white"
+                    style="@style/TimelineTextView" />
+
+            </FrameLayout>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/layoutBackNext"
+        app:layout_constraintTop_toBottomOf="@+id/svTimeline"
+        android:layout_marginBottom="@dimen/_8sdp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <include
+                android:id="@+id/layoutHead"
+                layout="@layout/layout_head_unit_pressure"/>
+
+            <include
+                android:id="@+id/layoutPressure"
+                layout="@layout/layout_pressure_lateral"/>
+            <include
+                android:id="@+id/layoutMiniSprinkler"
+                layout="@layout/layout_mini_sprinkler_radius"
+                android:visibility="gone"
+                tools:visibility="visible"/>
+            <include
+                android:id="@+id/layoutLeakage"
+                layout="@layout/layout_leakage_reading"/>
+            <include
+                android:id="@+id/layoutGrommetSpacing"
+                layout="@layout/layout_grommet_spacing" />
+            <include
+                android:id="@+id/layoutGrommetCount"
+                layout="@layout/layout_grommet_count"
+                android:visibility="gone"
+                tools:visibility="visible"/>
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <include
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:id="@+id/layoutBackNext"
+        layout="@layout/layout_back_next"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="@dimen/_8sdp"/>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

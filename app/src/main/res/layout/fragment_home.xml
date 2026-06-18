@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/tvVersionName"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:rowCount="2"
+            android:columnCount="2"
+            >
+
+
+            <LinearLayout
+                    android:id="@+id/llScan"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:paddingVertical="@dimen/_8sdp"
+                    android:gravity="center">
+
+
+                    <ImageView
+                        android:layout_width="@dimen/_110sdp"
+                        android:layout_height="@dimen/_110sdp"
+                        android:src="@drawable/ic_qr_code_2"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:ellipsize="end"
+                        android:layout_marginHorizontal="@dimen/_5sdp"
+                        android:text="Scan QR Code for \n New Inspection"
+                        android:textSize="@dimen/_13ssp"
+                        android:maxLines="2"
+                        android:fontFamily="@font/montserrat"
+                        android:textColor="@color/color_212121"
+                        />
+
+                </LinearLayout>
+
+
+
+                <LinearLayout
+                    android:id="@+id/llIncomplete"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingVertical="@dimen/_8sdp">
+
+
+                    <ImageView
+                        android:layout_width="@dimen/_110sdp"
+                        android:layout_height="@dimen/_110sdp"
+                        android:src="@drawable/ic_incomplete_inspections"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center"
+                        android:ellipsize="end"
+                        android:layout_marginHorizontal="@dimen/_5sdp"
+                        android:text="Incomplete Inspection(s)"
+                        android:textSize="@dimen/_13ssp"
+                        android:maxLines="2"
+                        android:fontFamily="@font/montserrat"
+                        android:textColor="@color/color_212121"
+                        />
+
+                </LinearLayout>
+
+
+
+
+
+                <LinearLayout
+                    android:id="@+id/llPast"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingVertical="@dimen/_8sdp">
+
+
+                    <ImageView
+                        android:layout_width="@dimen/_110sdp"
+                        android:layout_height="@dimen/_110sdp"
+                        android:src="@drawable/ic_past_inspections"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:ellipsize="end"
+                        android:layout_marginHorizontal="@dimen/_5sdp"
+                        android:text="Past Inspection(s)"
+                        android:textSize="@dimen/_13ssp"
+                        android:maxLines="2"
+                        android:fontFamily="@font/montserrat"
+                        android:textColor="@color/color_212121"
+                        />
+
+                </LinearLayout>
+
+
+
+
+                <LinearLayout
+                    android:id="@+id/llSettings"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingVertical="@dimen/_8sdp">
+
+                    <ImageView
+                        android:layout_width="@dimen/_110sdp"
+                        android:layout_height="@dimen/_110sdp"
+                        android:src="@drawable/ic_settings_2"/>
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:ellipsize="end"
+                        android:layout_marginHorizontal="@dimen/_5sdp"
+                        android:text="Settings"
+                        android:textSize="@dimen/_13ssp"
+                        android:maxLines="2"
+                        android:fontFamily="@font/montserrat"
+                        android:textColor="@color/color_212121" />
+
+                </LinearLayout>
+
+
+
+        </GridLayout>
+
+
+    </ScrollView>
+
+
+    <TextView
+        android:id="@+id/tvVersionName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/raleway"
+        android:textColor="@color/color_686868"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:textSize="@dimen/_12ssp"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:text="App Version 2.0.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
